@@ -1,77 +1,40 @@
+# WabiSabi Tech Solutions
 
-# 🌿 WabiSabi Organization
+WabiSabi is a small software and AI studio in India. We take over slow manual work with AI agents and automation, and build web and mobile apps for clients and for ourselves.
 
-Welcome to the official GitHub organization for **WabiSabi** — a collective of developers, designers, and thinkers building elegant, minimal, and impactful software products.
+Website: [wabisabitech.in](https://wabisabitech.in)
 
----
+## What we do
 
-## 🧭 Philosophy
+- **Technical consultancy.** What to build, what to buy, what to leave alone.
+- **AI agents and RAG.** Assistants that answer from your own documents.
+- **Workflow automation.** Forms, approvals and handoffs, moved by software.
+- **Web and mobile apps.** Built with Next.js and React Native.
+- **Personalised solutions.** When nothing ready-made fits, we build around how you work.
 
-At **WabiSabi**, we embrace simplicity, clarity, and purpose in software. Like the Japanese concept we’re named after, we find beauty in minimalism, imperfection, and thoughtful craftsmanship.
+## Work
 
----
+This list includes prototypes and work from past client contracts.
 
-## 🛠️ What We Build
+| Work | What it is | Status |
+|---|---|---|
+| [Share India Insurance](https://www.shareindiainsurance.com) | The public website, which we rebuilt and maintain, and AI tools for insurance work: InsurAI, PolicyWise, Cyrus and InsureBot | Live |
+| [NitiCover](https://niticover.com) | The website of a company that makes AI agents for commercial insurance brokers in India | Live |
+| [SiteOS](https://www.thesiteos.com) | AI-powered construction management software. The website and tools were created and drafted by the SiteOS team, updated and maintained by WabiSabi | Live |
+| [GamePlan Cafe](https://gameplancafe.in) | The website of a sports-themed health and fitness cafe in Aundh, Pune | Live |
+| [yashsarang.com](https://yashsarang.com) | The personal website of the founder of WabiSabi | Live |
+| LexBharat | A RAG-powered legal assistant for Indian law professionals. Not released yet | Upcoming product |
+| IIT Bombay (C-MInDS) | Website proposal for the Centre for Machine Intelligence and Data Science | Website proposal |
+| Wabi CRM | A customised version of the open-source [Atomic CRM](https://marmelab.com/atomic-crm/) | Customised open source |
+| LearnSys LMS | A customised version of the open-source [Moodle](https://moodle.org) learning management system | Customised open source |
+| Voice gateway | Real-time voice conversations with answers from local documents | Prototype |
+| Recommendation engine | RAG-based recommendations for any subject area | Prototype |
+| WabiSabi agent | Our own voice and chat agent, answering from company documents | Prototype |
 
-We create open-source and private tools in:
+## Repositories
 
-- 🌐 Modern Web Development (Next.js, TypeScript, Tailwind)
-- ⚙️ DevOps & Automation (GitHub Actions, Docker, CI/CD)
-- 🧠 AI & Systems (Multi-agent systems, orchestration frameworks)
-- 🔒 Security-first APIs & Infrastructure
-- 🎨 Design Systems and Frontend UI Kits
+Our code repositories are private. The website shows the work: [wabisabitech.in/work](https://wabisabitech.in/work).
 
----
+## Contact
 
-## 📁 Repositories
-
-Explore our repositories to discover:
-
-- **Starter Templates** for production-ready web apps
-- **Reusable Components** for modern frontend stacks
-- **DevOps Pipelines** for zero-downtime delivery
-- **Internal Tools** for operational excellence
-- **AI Prototypes** for intelligent agents and workflows
-
----
-
-## 🧑‍💻 Contributing
-
-We welcome contributions from like-minded developers!  
-Please read our [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before submitting PRs or issues.
-
----
-
-## 🚀 Deployment & Dev Standards
-
-We follow:
-
-- Pull Request–based workflows
-- Fork & Feature Branch development model
-- `.env`-based secrets and configuration
-- Prettier, ESLint, and commit hooks for quality
-
-All projects must include:
-
-- ✅ `README.md` with usage and setup
-- ✅ CI pipelines via GitHub Actions
-- ✅ Structured `components/` and `_components/` folders for clean DX
-
----
-
-## 🧬 Contact & Community
-
-We’re a small, focused group. Want to collaborate?  
-Reach out via GitHub Issues or contact the maintainer directly.
-
----
-
-## 📜 License
-
-Most repos use the **MIT License**, unless stated otherwise.  
-Please check individual repositories for license terms.
-
----
-
-_“Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away.”_  
-― Antoine de Saint-Exupéry
+Tell us what is broken, or missing. Two sentences are enough: [contact@wabisabitech.in](mailto:contact@wabisabitech.in)
